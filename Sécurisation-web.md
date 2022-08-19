@@ -1,15 +1,26 @@
 # Analyse de sécurité
 
 ##  Identification des risques
-* Attaque DDOS
+* Attaque DDOS<br>
+Envoies de multiples requêtes aux serveur entravant sa gestion des requêtes reçues et le rendant incapable de fonctionner correctement.
 * Vol d'information (Man in the Middle)<br>
 Interception des données transitant sur le réseau lors d'une communication de A vers B.
 *  Injection SQL<br>
-Surcharger le serveur de requêtes le rendant inutile car submerger de requête à traiter.
+Injecter dans une requête SQL un morceau non prévu par le système, souvent via l'envoi d'un formulaire permettant de modifier le contenu de la base de données ou de récupérer des données.
 
 ## Contre mesures
 
 * Contre-mesures contrant les risques identifiés
+DDoS: <br>
+installation d'une couverture anti-DDos
+Mise en place d'un pare-feu 
+Man in the middle : <br>
+Sécurisation du traffic en hashant ou cryptant les données de manière asymétrique.
+Injection SQL : <br>
+Utiliser des procédures stockées à la place du SQL dynamique afin d’éviter l’injection SQL
+Utiliser des comptes utilisateurs SQL à accès limité autant que possible
+Utiliser des requêtes SQL paramétrées : des requêtes à trous sont envoyées au serveur SQL qui les complétera à l’aide des paramètres qui lui sont envoyés.
+
 
 * Choix des contre-mesures et justification. 
 
