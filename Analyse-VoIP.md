@@ -19,11 +19,11 @@ Une boîte vocale doit être mise à disposition des employé.
 # Choix et justification d'une solution
 
 Notre choix c'est porté sur  Asterisk pour diverses raisons:
-*fiabilité et robustesse 
-*Il dispose d'une messagerie vocale et de la redirection d'appels.
-*Documentation disponible
-*Gratuité
-*Logiciel le plus utilisé pour la VoIP
+* fiabilité et robustesse 
+* Il dispose d'une messagerie vocale et de la redirection d'appels.
+* Documentation disponible
+* Gratuité
+* Logiciel le plus utilisé pour la VoIP
 
 # Element de configuration
 
