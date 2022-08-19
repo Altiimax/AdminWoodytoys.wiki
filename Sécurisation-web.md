@@ -1,6 +1,15 @@
 # Analyse de sécurité
 
 * Identification des risques
+## L'entreprise dispose de trois sites différents
+* Un site vitrine
+* un site web public présentant les produits
+* un site privé pour la gestion interne
+
+## Les risques encourus sont les suivants 
+* attaque DDOS
+* Vol d'information (Man in the Middle)
+* Injection SQL
 
 * Contre-mesures contrant les risques identifiés
 
