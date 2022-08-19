@@ -1,44 +1,38 @@
 # Organisation des configurations 
 
-On peut retrouver les fichiers de configuration : Lien vers le fichier
+* Le fichier [named.conf] est le fichier de configuration principal du serveur DNS. Il nous permet d'ajouter les autres fichier de configuration ci-dessous à la configuration principale.
 
-Dans le dossier configFiles Dns on peut retrouver.
-* le fichier de zone
+* Le fichier [named.conf.local] contient la configuration locale du serveur DNS. Ici, cela nous permettent de définir d'une part, une access-list et d'autre part de l'accessibilité aux réseaux interne et externe ainsi que les zones associée au domaine.
 
-Fichier contenant les ressources records de la zone NOM_DE_ZONE.
-* Le fichier de configuration Bind9 
+* Le fichier [named.conf.option] contient l'ensemble des options de configuration du serveur DNS. Il nous permet ici de définir des Forwarders à qui le serveur DNS va transmettre les requêtes qu'il ne sait pas résoudre.
 
-fichier de configuration générales de bind. C'est dans ce fichier que les zones sont nommées et listées.
-
-Un dockerfile: Lien dockerfile
-
-Dans le container tout les fichiers de configuration seront ajoutés dans le dossier etc/bind.
+* Le fichier [named.conf.default-zones]contient les zones par défaut du serveur DNS.
  
 # Maintenance
 
 ## commandes utiles
 
-lancer le service bind9.
+*Lancer le service bind9.
 `service named start` ou named -g -& (-& permet de lancer le service en arrière plan)
 
-arrêter le service bind9.
+*Arrêter le service bind9.
 `service namedstop`
 
-affichage du status du service bind9.
+*Affichage du status du service bind9.
 `service namedstatus`
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
-Arrêtez le service bind.
+*Arrêtez le service bind.
 
 `service bind9 stop`
 
-mettez à jour Bind9.
+*Mettre à jour Bind9.
 
 ` apt-get update`
 ` apt-get upgrade Bind`
 
-mettez à jour Bind9.
+*Mettre à jour Bind9.
 
 `apt-get install bind9`
 
