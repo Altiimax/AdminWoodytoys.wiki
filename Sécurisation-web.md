@@ -14,8 +14,10 @@ Injecter dans une requête SQL un morceau non prévu par le système, souvent vi
 <br> DDoS:
 <br> installation d'une couverture anti-DDos
 <br> Mise en place d'un pare-feu 
+<br>
 <br> Man in the middle : 
 <br> Sécurisation du traffic en hashant ou cryptant les données de manière asymétrique.
+<br>
 <br> Injection SQL : 
 <br> Utiliser des procédures stockées à la place du SQL dynamique afin d’éviter l’injection SQL
 <br>  Utiliser des comptes utilisateurs SQL à accès limité autant que possible
