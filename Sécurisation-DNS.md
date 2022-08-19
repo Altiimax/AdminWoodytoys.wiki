@@ -90,7 +90,7 @@ On peut renommer les fichiers généré en :
 
 `dnssec-validation auto;`
 
-3. on inclut les 2 fichiers .key qui ont été créé dans le fichier de zone mes-a1.ephec-ti.be
+3. on inclut les 2 fichiers .key qui ont été créé dans le fichier de zone Nom_DE_DOMAINE.be
 
 `$INCLUDE [nom de la clef ksk].key`
 `$INCLUDE [nom de la clef zsk].key`
