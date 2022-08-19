@@ -35,3 +35,7 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 
 Sources:
 * https://fr.wikipedia.org/wiki/Postfix
+* https://doc.ubuntu-fr.org/postfix
+* https://fr.wikipedia.org/wiki/Sendmail
+* https://fr.wikipedia.org/wiki/Dovecot
+* https://www.dovecot.org/
