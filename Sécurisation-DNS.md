@@ -9,7 +9,7 @@ Ce risque peut causer le fait que l'utilisateur ne sera pas correctement redirig
 * Spoofing<br>
 Le spoofing correspond à un hacker se fasse passer pour le DNS en récupérant le numéro d'identification de la requête DNS en écoutant le réseau. En récupérant le numéro de la requête il envoie une réponse au client avant le DNS, le client utilise alors l'adresse ip du hacker.
 
-* DDOS<br>
+* DDoS<br>
 Déni de service en innondant le serveur de requête DNS rendant le serveur inaccessible par les vrais clients.
 
 ## Attaque par amplification DNS
