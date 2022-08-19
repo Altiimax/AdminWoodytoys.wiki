@@ -12,8 +12,8 @@ Une boîte vocale doit être mise à disposition des employé.
 # Comparatif 
 | Solution |Prix par an  	|OS|  Protocol|   Chiffrement| Documentation|
 |---   |---	|---	|---	|---	|---|
-| Asterisk |   Gratuit |   	Linux|  	|   	|
-|Elastix |  Essai Gratuit Puis Payant |   	Linux|   Réduit les coups car exploite entièrement le réseau internet de l'entreprise Flexible évoluie rapidement	|   
+| Asterisk |   Gratuit |   	Linux|  SIP, H.323, IAX, MGCP, XMPP, google talk	|   TLS, SRTP	| Nombreuses documentation|
+|Elastix |  Essai Gratuit Puis Payant |   	Linux|   Sip, IAX, H.323, XMPP	|   TLS, SRTP| Faible documentation |
 
 
 
