@@ -25,12 +25,12 @@ Francois Temmerman
 
 | Semaine  | A terminer  |
 |---|---|
-| S4  | Mise en place des outils  |
-| S5  | Configuration DNS   |
+| S4  |  |
+| S5  |    |
 | S6  |  |
 | S7  |   |
-| S8  | Analyse services DNS,WEB,MAIL,VOIP  |
-| S9  |  Documentation DNS + config VOIP, WEB |
+| S8  |  |
+| S9  |   |
 | S10  |   |
 | S11  |   |
 | S12  |   |
