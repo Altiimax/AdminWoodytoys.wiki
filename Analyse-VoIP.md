@@ -6,8 +6,8 @@ En interne l'entreprise doit également avoir un service VoIP comprenant, un pos
 Une boîte vocale doit être mise à disposition des employé.
 
 # Identification et comparaison des solutions possibles
-* A. Asterisk spécialement pour système Unix
-* B. Elastix nombreuse fonctionnalité disponible
+* A. Asterisk spécialement pour système Unix, permet la messagerie vocale, files d'attentes, la redirection des appels, mise en place de musique d'attente. Permet de faire des conférence si on y ajoute des modules supplémentaire. 
+* B. Elastix nombreuse fonctionnalité disponible, basé sur le logiciel Asterisk, propose une solution globale dont une distribution Debian.
 
 # Comparatif (non finalisé)
 | Solution |Prix par an  	|OS|  Avantages|   Inconvénients|
@@ -18,7 +18,7 @@ Une boîte vocale doit être mise à disposition des employé.
 
 # Choix et justification d'une solution
 
-* Asterisk pour sa gratuité, fiabilité et robustesse cela fait de lui un des plus utilisé pour la VoIP. Il dispose d'une messagerie vocale, de la redirection d'appels.
+* Asterisk pour sa gratuité, fiabilité et robustesse cela fait de lui un des logiciels plus utilisé pour la VoIP. Il dispose d'une messagerie vocale et de la redirection d'appels.
 
 # Element de configuration
 
