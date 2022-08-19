@@ -1,6 +1,6 @@
 #  Identification des risques
 
-## DNS Cache Poisoning et spoofing [1] [2] [4]
+## DNS Cache Poisoning et spoofing 
 
 Le cache poisonning et spoofing permet à des hackers d'acheminer les utilisateurs souhaitant aller sur un site vers un faux site. 
 
