@@ -10,7 +10,7 @@ Ce risque peut causer le fait que l'utilisateur ne sera pas correctement redirig
 
 les attaques par amplification DNS renforcent les attaques de déni de service distribuées (DDoS).
 
-Envoies de multiples requêtes aux serveur entravant sa gestion des requêtes reçues et le rendant incapable de fonctionner correctement. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
+Envoies de multiples requêtes au serveur entravant sa gestion des requêtes reçues et le rendant incapable de fonctionner correctement. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
 
 Pour réaliser des attaques DDoS, on utilise un botnet, mais dans ce cas-là le botnet ne va pas prendre la victime directement pour cible, mais il va envoyer ses requêtes vers d'autres systèmes et services.
 En répondant, ces systèmes et services vont envoyer du trafic encore plus important vers la victime.
