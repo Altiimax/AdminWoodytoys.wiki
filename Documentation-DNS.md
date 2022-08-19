@@ -23,16 +23,16 @@
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
-*Arrêtez le service bind.
+* Arrêtez le service bind.
 
 `service bind9 stop`
 
-*Mettre à jour Bind9.
+* Mettre à jour Bind9.
 
 ` apt-get update`
 ` apt-get upgrade Bind`
 
-*Mettre à jour Bind9.
+* Mettre à jour Bind9.
 
 `apt-get install bind9`
 
@@ -51,7 +51,7 @@ Ajout de service dans votre fichier de zone:
 
 `[nom du service] IN [ressource records][ adresse IP du vps sur lequelle le service est hébergé]`
 
-### Les différentes RR
+### Les différents RR
 
 * A : contient une adresse IPv4
 * AAAA : contient une adresse IPv6
@@ -61,7 +61,7 @@ Ajout de service dans votre fichier de zone:
 * NS : Indique quel serveur DNS fait autorité
 * SRV : contient des informations sur un serveur d'autres services
 
-Lorsque vous ajoutez de nouveaux éléments dans la configuration de Bind il vous faut relancer le serveur DNS afin que les changements soient pris en compte. Pour cela vous pouvez utiliser cette commande:
+Lorsque l'on ajoute de nouveaux éléments dans la configuration de Bind il vous faut relancer le serveur DNS afin que les changements soient prit en compte. Pour cela il faut executer cette commande:
 
 `service bind9 restart`
 
@@ -69,7 +69,7 @@ Lorsque vous ajoutez de nouveaux éléments dans la configuration de Bind il vou
 
 ## Procédures et collecte d'information
 
-En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
+En cas de problèmes, voici les éléments à observer pour trouver des informations de debug : 
 
 * Les logs de Bind9 qui se trouvent dans le dossier /var/log/named/named.log
 * Netstat : Affiche toutes les connexions TCP actives et les ports TCP et UDP sur lesquels l'ordinateur écoute.
