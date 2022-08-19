@@ -1,10 +1,10 @@
 # Analyse de sécurité
 
 * Identification des risques
-*** attaque DDOS
-* Vol d'information (Man in the Middle)<br>
+### attaque DDOS
+###  Vol d'information (Man in the Middle)<br>
 Interception des données transitant sur le réseau lors d'une communication de A vers B.
-* Injection SQL<br>
+###  Injection SQL<br>
 Surcharger le serveur de requêtes le rendant inutile car submerger de requête à traiter.
 
 ## Les risques encourus sont les suivants 
