@@ -101,22 +101,20 @@ file “NOM_DE_DOMAINE.signed”;
 
 6. Test grâce à dns lookup tools avec l'option DNSKEY (https://mxtoolbox.com/SuperTool.aspx)
 
-![](https://github.com/WassimBouhdid/Projet-Admin-2-EPHEC/blob/main/images%20wiki/dnskey%20ok.PNG)
-
 # Sources:
 
-* Gérard, C. (2020, 19 mars). Les 3 attaques DNS les plus communes et comment les combattre - L' ; actualité cybersécurité, propriété intellectuelle et noms de domaine. L’actualité cybersécurité, propriété intellectuelle et noms de domaine. Consulté le 7 mai 2022, à l’adresse https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/#:%7E:text=L’empoisonnement%20DNS%20survient%20lorsque,la%20machine%20de%20chaque%20utilisateur.
+* https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/#:%7E:text=L’empoisonnement%20DNS%20survient%20lorsque,la%20machine%20de%20chaque%20utilisateur.
 
-* [1] A. (2021, 22 juin). Les principaux types d’attaques DNS et comment les empêcher. Informatique Mania. Consulté le 7 mai 2022, à l’adresse https://www.informatique-mania.com/securite/les-principaux-types-dattaques-dns-et-comment-les-empecherslug/
+* https://www.informatique-mania.com/securite/les-principaux-types-dattaques-dns-et-comment-les-empecherslug/
 
-*  [2] DNS Spoofing : fonctionnement et protection. (2020, 12 octobre). IONOS Digitalguide. Consulté le 7 mai 2022, à l’adresse https://www.ionos.fr/digitalguide/serveur/securite/dns-spoofing/
+* https://www.ionos.fr/digitalguide/serveur/securite/dns-spoofing/
 
-* [3] Lima, A. (2021, février). Types d’attaques DNS et tactiques de sécurité. Acervo Lima. Consulté le 7 mai 2022, à l’adresse https://fr.acervolima.com/types-d-attaques-dns-et-tactiques-de-securite/
+* https://fr.acervolima.com/types-d-attaques-dns-et-tactiques-de-securite/
 
-* [4] https://www.afnic.fr/wp-media/uploads/2021/01/DNS-types-dattaques-et-techniques-de-se%CC%81curisation.pdf
+* https://www.afnic.fr/wp-media/uploads/2021/01/DNS-types-dattaques-et-techniques-de-se%CC%81curisation.pdf
 
-* [5] Hermoso, S. (2020, 4 février). How to : Deploying DNSSEC with BIND and Ubuntu Server. APNIC Blog. Consulté le 10 mai 2022, à l’adresse https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/
+* https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/
 
-* [6] fail2ban [Wiki ubuntu-fr]. (2020, 25 mars). ubuntu. Consulté le 10 mai 2022, à l’adresse https://doc.ubuntu-fr.org/fail2ban
+* https://doc.ubuntu-fr.org/fail2ban
 
-* [7] Saive, R. (2021, 30 décembre). Disable or Enable SSH Root Login and Limit SSH Access in Linux. Tecmint. Consulté le 10 mai 2022, à l’adresse https://www.tecmint.com/disable-or-enable-ssh-root-login-and-limit-ssh-access-in-linux/
+* https://www.tecmint.com/disable-or-enable-ssh-root-login-and-limit-ssh-access-in-linux/
