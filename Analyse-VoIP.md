@@ -10,7 +10,7 @@ Une boîte vocale doit être mise à disposition des employé.
 * B. Elastix nombreuse fonctionnalité disponible, basé sur le logiciel Asterisk, propose une solution globale dont une distribution Debian.
 
 # Comparatif 
-| Solution |Prix par an  	|OS|  Avantages|   Inconvénients|
+| Solution |Prix par an  	|OS|  Protocol|   Chiffrement| Documentation|
 |---   |---	|---	|---	|---	|
 | Asterisk |   Gratuit |   	Linux|  	|   	|
 |Elastix |  Essai Gratuit Puis Payant |   	Linux|   Réduit les coups car exploite entièrement le réseau internet de l'entreprise Flexible évoluie rapidement	|   
