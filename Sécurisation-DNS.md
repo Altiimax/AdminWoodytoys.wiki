@@ -14,11 +14,11 @@ Déni de service en innondant le serveur de requête DNS rendant le serveur inac
 
 ## Attaque par amplification DNS
 
-les attaques par amplification DNS renforcent les attaques de déni de service distribuées (DDoS).
+Les attaques par amplification DNS renforcent les attaques de déni de service distribuées (DDoS).
 
-Envoies de multiples requêtes au serveur entravant sa gestion des requêtes reçues et le rendant incapable de fonctionner correctement. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
+Envoies de multiples requêtes au serveur entravant sa gestion des requêtes et donc le rendre incapable de fonctionner correctement. Ceci cause une surcharge et provoque des ralentissements au niveau de la victime.
 
-Pour réaliser des attaques DDoS, on utilise un botnet, mais dans ce cas-là le botnet ne va pas prendre la victime directement pour cible, mais il va envoyer ses requêtes vers d'autres systèmes et services.
+Les attaques DDoS sont réalisés par l'intermédiaire de Botnet, c'est à dire des ordinateurs  qui sont infecté mais ne sont pas la cible de l'attaque, ils ont utilisé pour envoyer des requêtes vers d'autres systèmes et services.
 En répondant, ces systèmes et services vont envoyer du trafic encore plus important vers la victime.
 La victime sera alors plus gravement touchée. 
 
@@ -26,7 +26,7 @@ La victime sera alors plus gravement touchée.
 
 Une attaque DDoS est une attaque dans laquelle utilise un réseau d'ordinateurs infectés par un logiciel afin d'envoyer une grande quantité de trafic vers une cible. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
 
-#  Contre-mesures contrant les risques identifiés [3] [4]
+#  Contre-mesures contrant les risques identifiés
 
 ## Contre-mesures globale
 
@@ -34,7 +34,7 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseau d'ordinateurs 
 
 ## DNS Cache Poisoning et spoofing
 
-* Mettre à jour régulièrement le service et dans notre cas Bind9
+* Mettre à jour régulièrement le service, dans notre cas Bind9
 * La diminution des TTL
 * Suppression régulière des caches DNS
 * Configuration de DNSSEC
@@ -42,7 +42,7 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseau d'ordinateurs 
 ## Attaque par amplification DNS
 
 * Configuration d'un firewall permettant de reconnaitre les attaques DDoS
-* Héberger le service sur plusieurs serveurs et faire du node balancing comme ça si un serveur est surchargé un autre peut prendre le relai (redondance)
+* Héberger le service sur plusieurs serveurs et faire du node balancing de manière à ce que si un serveur est surchargé un autre prend le relai (redondance)
 
 ## Attaque DDoS
 
@@ -53,8 +53,8 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseau d'ordinateurs 
 
 ## Sécurisation des VPS
 
-* Fail2ban [6]
-* Authentification par clef ssh [7]
+* Fail2ban
+* Authentification par clef ssh
 * Mettre à jour régulièrement le contenu du VPS
 
 ## sécurisation BIND9
@@ -95,11 +95,11 @@ On peut renommer les fichiers généré en :
 `$INCLUDE [nom de la clef ksk].key`
 `$INCLUDE [nom de la clef zsk].key`
 
-4. Signez la zone DNS
+4. Signer la zone DNS
 
- `dnssec-signzone -o [nom de la zone] -N INCREMENT -t -k [clefksk] db.l2-5.ephec-ti.be [clefzsk]`
+ `dnssec-signzone -o [nom de la zone] -N INCREMENT -t -k [clefksk] Nom_DE_DOMAINE.be [clefzsk]`
 
-Cette commande va créer un fichier qui s'appellera "mes-a1.ephec-ti.be.signed".
+Cette commande va créer un fichier qui s'appellera "Nom_DE_DOMAINE.be.signed".
 
 5. Ajouter le fichier signé dans la configuration de zone dans le fichier named.conf
 
