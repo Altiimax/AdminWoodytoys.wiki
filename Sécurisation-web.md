@@ -7,7 +7,7 @@ Interception des données transitant sur le réseau lors d'une communication de 
 *  Injection SQL<br>
 Surcharger le serveur de requêtes le rendant inutile car submerger de requête à traiter.
 
-## Les risques encourus sont les suivants 
+## Contre mesures
 
 * Contre-mesures contrant les risques identifiés
 
