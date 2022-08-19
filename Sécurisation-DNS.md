@@ -70,7 +70,7 @@ Une attaque DDoS est une attaque dans laquelle utilise un réseau d'ordinateurs 
 `allow-recursion { none; };
  recursion no;`
 
-## Configuration DNSSEC [5]
+## Configuration DNSSEC 
 
 1. Création de 2 clés grâce à dnssec-keygen:
 ` dnssec-keygen -a RSASHA256 -b 2048 -f KSK mes-a1.ephec-ti.be`
