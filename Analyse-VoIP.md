@@ -9,7 +9,7 @@ Une boîte vocale doit être mise à disposition des employé.
 * A. Asterisk spécialement pour système Unix, permet la messagerie vocale, files d'attentes, la redirection des appels, mise en place de musique d'attente. Permet de faire des conférence si on y ajoute des modules supplémentaire. 
 * B. Elastix nombreuse fonctionnalité disponible, basé sur le logiciel Asterisk, propose une solution globale dont une distribution Debian.
 
-# Comparatif (non finalisé)
+# Comparatif 
 | Solution |Prix par an  	|OS|  Protocol|   Chiffrement| Documentation|
 |---   |---	|---	|---	|---	|
 | Asterisk |   Gratuit |   	Linux|   SIP, IAX, MGCP, XMPP, H.323	|  	TLS, SRTP| Nombreuse documentations disponibles |
