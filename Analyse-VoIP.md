@@ -11,6 +11,8 @@ Une boîte vocale doit être mise à disposition des employé.
 
 # Comparatif 
 | Solution |Prix par an  	|OS|  Protocol|   Chiffrement| Documentation|
+|---   |---	|---	|---	|---	|
+
 
 
 # Choix et justification d'une solution
