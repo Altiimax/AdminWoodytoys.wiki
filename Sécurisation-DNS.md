@@ -2,7 +2,7 @@
 
 ## DNS Cache Poisoning et spoofing 
 
-Le cache poisonning et spoofing permet à des hackers d'acheminer les utilisateurs souhaitant aller sur un site vers un faux site. 
+Le cache poisonning et spoofing permet à des hackers de rediriger les utilisateurs vers un faux site web ressemblant ou identique au site web réel. 
 
 Ce risque peut causer le fait que l'utilisateur ne sera pas correctement redirigé vers le bon site, mais aussi du phishing (récupération de données personnelles)si l'utilisateur interagit avec ce site frauduleux.
 
@@ -10,7 +10,7 @@ Ce risque peut causer le fait que l'utilisateur ne sera pas correctement redirig
 
 les attaques par amplification DNS renforcent les attaques de déni de service distribuées (DDoS).
 
-Une attaque DDoS est une attaque dans laquelle utilise un réseau d'ordinateurs infectés par un logiciel afin d'envoyer une grande quantité de trafic vers une cible. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
+Envoies de multiples requêtes aux serveur entravant sa gestion des requêtes reçues et le rendant incapable de fonctionner correctement. Cela cause donc une surcharge et des ralentissements au niveau de la victime.
 
 Pour réaliser des attaques DDoS, on utilise un botnet, mais dans ce cas-là le botnet ne va pas prendre la victime directement pour cible, mais il va envoyer ses requêtes vers d'autres systèmes et services.
 En répondant, ces systèmes et services vont envoyer du trafic encore plus important vers la victime.
