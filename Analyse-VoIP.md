@@ -25,6 +25,20 @@ Notre choix c'est porté sur  Asterisk pour diverses raisons:
 * Gratuité
 * Logiciel le plus utilisé pour la VoIP
 
+## Plan d'adressage
+| Département| Numéro| 
+|---|---| 
+|Boîte vocale|10|
+|Direction|100|
+|Secretriat|200|
+|Service comptable|300|
+|Bureau comptable 1|301|
+|Bureau comptable 2|302|
+|Service commercial|400|
+|Smartphone du commercial|401|
+|Atelier|500|
+|Hangar|600|
+
 # Element de configuration
 
 - [] Installer et configurer le service VoIP
