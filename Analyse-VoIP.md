@@ -3,7 +3,7 @@ L'entreprise doit pouvoir être joignable en VoIP depuis l'extérieur et être r
 En interne l'entreprise doit également avoir un service VoIP comprenant, un poste pour les ouvrier dans l'atelier et le hangar service interne uniquement. Le secrétariat dispose d'un softphone pour contacter aussi bien en interne qu'externe. 
 <br>Les comptables ont tout les deux un poste avec le même numéro, ils peuvent joindre n'importe qui en interne sauf le directeur. Les commerciaux doivent pouvoir joindre tout le monde sauf le directeur et pouvoir téléphoner depuis leur smartphone en déplacement. 
 <br>La Direction qui doit pouvoir joindre tout le monde ainsi que l'extérieur, il ne peut pas être joignable directement sans passer par le secrétariat.
-Une boîte vocale doit être mise à disposition des employé.
+Une boîte vocale doit être mise à disposition des employés.
 
 # Identification et comparaison des solutions possibles
 * A. Asterisk spécialement pour système Unix, permet la messagerie vocale, files d'attentes, la redirection des appels, mise en place de musique d'attente. Permet de faire des conférence si on y ajoute des modules supplémentaire. 
