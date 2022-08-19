@@ -1,10 +1,16 @@
-#  Identification des risques
+#  Sécurisation
 
-## DNS Cache Poisoning et spoofing 
+## Identification des risques
 
-Le cache poisonning et spoofing permet à des hackers de rediriger les utilisateurs vers un faux site web ressemblant ou identique au site web réel. 
-
+* Cache poisoning
+Le cache poisonning  permet à un hacker de rediriger les utilisateurs vers un faux site web ressemblant ou identique au site web réel. 
 Ce risque peut causer le fait que l'utilisateur ne sera pas correctement redirigé vers le bon site, mais aussi du phishing (récupération de données personnelles)si l'utilisateur interagit avec ce site frauduleux.
+
+* Spoofing
+Le spoofing correspond à un hacker se fasse passer pour le DNS en récupérant le numéro d'identification de la requête DNS en écoutant le réseau. En récupérant le numéro de la requête il envoie une réponse au client avant le DNS, le client utilise alors l'adresse ip du hacker.
+
+*DOS
+Déni de service en innondant le serveur de requête DNS rendant le serveur inaccessible par les vrais clients.
 
 ## Attaque par amplification DNS
 
