@@ -12,13 +12,13 @@
 
 ## commandes utiles
 
-*Lancer le service bind9.
+* Lancer le service bind9.
 `service named start` ou named -g -& (-& permet de lancer le service en arrière plan)
 
-*Arrêter le service bind9.
+* Arrêter le service bind9.
 `service namedstop`
 
-*Affichage du status du service bind9.
+* Affichage du status du service bind9.
 `service namedstatus`
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
