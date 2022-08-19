@@ -16,11 +16,14 @@ Une boîte vocale doit être mise à disposition des employé.
 |Elastix |  Essai Gratuit Puis Payant |   	Linux|   Sip, IAX, H.323, XMPP	|   TLS, SRTP| Faible documentation |
 
 
-
-
 # Choix et justification d'une solution
 
-* Asterisk pour sa gratuité, fiabilité et robustesse cela fait de lui un des logiciels plus utilisé pour la VoIP. Il dispose d'une messagerie vocale et de la redirection d'appels.
+Notre choix c'est porté sur  Asterisk pour diverses raisons:
+*fiabilité et robustesse 
+*Il dispose d'une messagerie vocale et de la redirection d'appels.
+*Documentation disponible
+*Gratuité
+*Logiciel le plus utilisé pour la VoIP
 
 # Element de configuration
 
@@ -33,6 +36,7 @@ Une boîte vocale doit être mise à disposition des employé.
 
 Sources:
 
+* https://www.asterisk.org/
 * https://wikimemoires.net/2011/03/etude-comparative-des-plateformes-voip-et-asterisk/ 
 * https://fr.wikipedia.org/wiki/Asterisk_(logiciel)
 * https://en.wikipedia.org/wiki/Elastix
