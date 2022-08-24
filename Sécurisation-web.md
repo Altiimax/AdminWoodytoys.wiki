@@ -32,8 +32,9 @@ Injecter dans une requête SQL un morceau non prévu par le système, souvent vi
 
 # Contre-mesures mises en place
 
-Installation certbot pour apache pour la création de certificats ssl 
+Installation certbot pour apache pour la création de certificats ssl. Les packages étant déjà présent sur linux cela permet de faciliter la mise en place du service par une simple installation : 
 - sudo apt install python3-certbot-apache
+Ensuite on s'assure du bon fionctionnement de Certbot pour les serveurs apache
 - sudo certbot --apache --agree-tos --preferred-challenges http -d kevvan.ephec-ti.be 
 
 
