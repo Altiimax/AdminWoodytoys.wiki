@@ -32,7 +32,9 @@ Injecter dans une requête SQL un morceau non prévu par le système, souvent vi
 
 # Contre-mesures mises en place
 
-Liste des contre-mesures réellement mises en place sur les VPS et leur configuration (Fail2Ban, Firewall etc.) + état des lieux de leur fonctionnement.  
+Installation certbot pour apache pour la création de certificats ssl 
+- sudo apt install python3-certbot-apache
+- sudo certbot --apache --agree-tos --preferred-challenges http -d kevvan.ephec-ti.be 
 
 
 ***
