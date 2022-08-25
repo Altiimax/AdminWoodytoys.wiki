@@ -27,17 +27,16 @@ COPY etc/hosts /etc/hosts
 
 * ouverture des ports d'écoute nécessaire au serveur mail
 EXPOSE 456
-# SMTP
+SMTP:
 EXPOSE 25
-# SMTP (STARTTLS for encryption)
+SMTP (STARTTLS for encryption):
 EXPOSE 587
-# POP3
+POP3:
 EXPOSE 110
-# SSL-POP (encrypted)
+SSL-POP (encrypted):
 EXPOSE 995
-# IMAP
-EXPOSE 143
-# IMAP (encrypted)
+MAP:
+IMAP (encrypted):
 EXPOSE 993
 
 # Etat d'avancement et de fonctionnement du prototype
