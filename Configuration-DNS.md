@@ -18,6 +18,18 @@ Activation du port d'écoute 53
 <br>
 * EXPOSE 53
 
+* named.conf.local
+<br>
+* named.conf.options
+<br>
+* named.conf.default-zones
+<br>
+* named.conf 
+<br>
+* db.local.kevin.ephec-ti.be
+<br>
+* db.kevin.ephec-ti.be
+
 
 Voici les fonctionnalités qui fonctionnent : 
 
