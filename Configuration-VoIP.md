@@ -29,31 +29,13 @@ On copie le contenu du dossier etc vers l'emplacement d'Asterisk
 
 # Etat d'avancement et de fonctionnement du prototype
 
-## Service 1 : 
+## 25/08/2022
 
-Configuré et testé, documentation encore à faire
-
-## Service 2 : 
-
-Configuré, mais bug en cours de résolution : Les utilisateurs internes ne peuvent pas utiliser le service.  
-
-## Service 3 : 
-
-En cours de configuration
-
-Etc. 
-
+Le serveur voip est configuré et les utilisateurs ont été créer pour chaque département.
 # Organisation du travail
 
 Description du mode de fonctionnement 
 
-## Bilan 1 au XX/XX 
-
-Qu'est ce qui fonctionne dans notre méthode de travail?  Qu'est ce qui ne fonctionne pas?  Que modifie-t'on pour la suite
-
-## Bilan 2 au XX/XX 
-
-Qu'est ce qui fonctionne?  Qu'est ce qui ne fonctionne pas?  Les mesures prises la dernière fois sont-elles efficaces?  Que modifie-t'on pour la suite
-
-Etc.  
+Pour ce Service François s'est occupé de la configuration du serveur VOIP et de la rédaction de la configuration sur le wiki.
+Kevin s'est lui occupé de la documentation et de la sécuité.
 
