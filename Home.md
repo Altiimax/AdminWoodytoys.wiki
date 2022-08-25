@@ -15,10 +15,10 @@ Francois Temmerman
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | A compléter  | A compléter  |  | Francois (3)| Francois (2)|   |
-| **Configuration**  | A compléter  | Francois (2)  |   |  A compléter| Francois (3) |   |
-| **Documentation**  |  Francois (2)| A compléter   |  | Francois (3)  | A compléter |   |
-| **Sécurisation**  |  Francois (2) | Francois (3)  |   |  A compléter  | A compléter |   |
+| **Analyse**  | KEVIN (2)  | KEVIN (3)   |  | Francois (3)| Francois (2)|   |
+| **Configuration**  | KEVIN (2)   | Francois (2)  |   |  KEVIN (3) | Francois (3) |   |
+| **Documentation**  |  Francois (3)| KEVIN (2)    |  | Francois (3)  | KEVIN (2)  |   |
+| **Sécurisation**  |  Francois (2) | Francois (3)  |   |  KEVIN (3)   | KEVIN (2)  |   |
 
 
 ## Plan de travail
