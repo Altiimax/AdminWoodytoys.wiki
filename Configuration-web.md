@@ -42,7 +42,9 @@ On copie nos fichiers pour les pages web dans le fichier www du service
 
 # Organisation du travail
 
-Description du mode de fonctionnement 
+Pour ce service Kevin s'est occupé de la configuration du serveur Web, et de la documentation de celui ci.
+François s'est occupé de la rédaction de la configuration et de la sécurité.
+
 
 ## Bilan 1 au 25/08/2022
 
