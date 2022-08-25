@@ -1,14 +1,10 @@
 # Organisation des configurations 
 
-On peut retrouver les fichiers de configuration : Lien github
-
 Dans le dossier configFilesMail Dns on peut retrouver.
 
 * le fichier main.cf : lien fichier
 
 Il s'agit du fichier principal de configuration de postfix
-
-* Le fichier de configuration de Dovecot : lien fichier
 
 Fichier principale de configuration de Dovecot
 
@@ -125,8 +121,5 @@ comment installer tcpdump ?
 pour lancer tcpdump.
 
 `tcpdump -i [nom de l'interface sur laquelle on veut une capture]`
-
-
-## Erreurs fréquentes
 
 
