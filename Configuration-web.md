@@ -14,6 +14,7 @@
 
 Dans le fichier DockerFile
 <br>
+<br>
 On copie les différents fichiers de configuration dans les dossiers du service Apache
 * COPY kevvan.ephec-ti.be.conf /etc/apache2/sites-available
 * COPY intranet.kevvan.ephec-ti.be.conf /etc/apache2/sites-available
