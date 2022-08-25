@@ -37,5 +37,5 @@ Le serveur voip est configuré et les utilisateurs ont été créer pour chaque 
 Description du mode de fonctionnement 
 
 Pour ce Service François s'est occupé de la configuration du serveur VOIP et de la rédaction de la configuration sur le wiki.
-Kevin s'est lui occupé de la documentation et de la sécuité.
+Kevin s'est lui occupé de la documentation et de la sécurité.
 
