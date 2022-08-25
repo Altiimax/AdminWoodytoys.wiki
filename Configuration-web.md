@@ -6,7 +6,10 @@
 * installation du firewall : sudo ufw app list
 * activation du profile apache, plus restrictif : sudo ufw allow ‘Apache’
 
-# Etat d'avancement et de fonctionnement du prototype
+# Configuration 
+* fichier b2b.kevvan.ephec-ti.be : contient le virtual host pour le site b2b avec le chemin vers l'emplacement des fichiers de configuration du site web
+* fichier intranet.kevvan.ephec-ti.be : contient le virtual host pour l'intranet ainsi que le chemin vers l'emplacement des fichiers de configuration du site web.
+* fichier kevvan.ephec-ti.be :  contient le virtual host pour le site web principal ainsi que le chemin vers l'emplacement des fichiers de configuration du site web.
 
 ## 
 
