@@ -2,9 +2,7 @@
 
 Dans le dossier configFilesMail Dns on peut retrouver.
 
-* le fichier main.cf : lien fichier
-
-Il s'agit du fichier principal de configuration de postfix
+* le fichier main.cf : Il s'agit du fichier principal de configuration de postfix
 
 Fichier principale de configuration de Dovecot
 
@@ -59,7 +57,6 @@ mettez à jour Dovecot.
 
 ` apt-get update`
 ` apt-get upgrade Dovecot`
-
 
 
 # ajouter/supprimer/modifier
