@@ -15,18 +15,17 @@ On copie les fichiers contenant les configuration pour Postfix vers le dossier c
 * COPY etc/postfix/master.cf /etc/postfix/master.cf
 
 
-* On copie les fichiers contenant les configuration pour dovecot vers le dossier correspondant
+On copie les fichiers contenant les configuration pour dovecot vers le dossier correspondant
 <br>
 * COPY etc/dovecot/conf.d/* /etc/dovecot/conf.d/
 * COPY etc/dovecot/dovecot.conf /etc/dovecot/dovecot.conf
-
-* On copie dans le dossier de configuration la liste des utilisateurs et on exécute celui ci
+On copie dans le dossier de configuration la liste des utilisateurs et on exécute celui ci
 <br>
 * COPY users /users
 * RUN newusers /users
 * RUN rm /users
 
-* On copie dans le dossier de configuration le fichier host contenant les informations nécessaire au fonctionnement du serveur mail
+On copie dans le dossier de configuration le fichier host contenant les informations nécessaire au fonctionnement du serveur mail
 <br>
 * COPY etc/hosts /etc/hosts
 
