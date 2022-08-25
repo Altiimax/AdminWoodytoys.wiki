@@ -8,7 +8,7 @@ Il s'agit du fichier principal de configuration de postfix
 
 Fichier principale de configuration de Dovecot
 
-Un dockerfile: lien dockerfile
+Un dockerfile, qui contient les commandes néceraire au fonctionnement du serveuren installant les services nécessaire et copiant les fichiers de configuration.
 
 Dans le container, tout les fichiers de configuration seront ajoutés dans le dossier etc/bind.
  
