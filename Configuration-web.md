@@ -1,26 +1,14 @@
-# Conventions et bonnes pratiques pour le repository
+# Conventions et bonnes pratiques pour le repository 
 
-Présentation et explication de vos conventions.  
+# Installation des services
 
-# Workflow de développement
-
-Explication + schéma de toutes les étapes depuis l'édition d'un fichier de configuration en local jusqu'au déploiement dans un container sur un VPS.  
+* installation du apache : sudo apt install apache2
+* installation du firewall : sudo ufw app list
+* activation du profile apache, plus restrictif : sudo ufw allow ‘Apache’
 
 # Etat d'avancement et de fonctionnement du prototype
 
-## Service 1 : 
-
-Configuré et testé, documentation encore à faire
-
-## Service 2 : 
-
-Configuré, mais bug en cours de résolution : Les utilisateurs internes ne peuvent pas utiliser le service.  
-
-## Service 3 : 
-
-En cours de configuration
-
-Etc. 
+## 
 
 # Organisation du travail
 
