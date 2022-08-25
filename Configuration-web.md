@@ -44,13 +44,10 @@ On copie nos fichiers pour les pages web dans le fichier www du service
 
 Description du mode de fonctionnement 
 
-## Bilan 1 au XX/XX 
+## Bilan 1 au 25/08/2022
 
-Qu'est ce qui fonctionne dans notre méthode de travail?  Qu'est ce qui ne fonctionne pas?  Que modifie-t'on pour la suite
+Le service Apache est configuré et fonctionnel. La redirection vers les pages web fonctionne correctement.
 
-## Bilan 2 au XX/XX 
 
-Qu'est ce qui fonctionne?  Qu'est ce qui ne fonctionne pas?  Les mesures prises la dernière fois sont-elles efficaces?  Que modifie-t'on pour la suite
-
-Etc.  
+  
 
