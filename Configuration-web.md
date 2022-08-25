@@ -2,7 +2,7 @@
 
 # Installation des services
 
-* installation du apache : sudo apt install apache2
+* installation du service apache : sudo apt install apache2
 * installation du firewall : sudo ufw app list
 * activation du profile apache, plus restrictif : sudo ufw allow ‘Apache’
 
