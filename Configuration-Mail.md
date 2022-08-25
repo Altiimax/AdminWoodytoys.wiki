@@ -34,20 +34,27 @@ COPY etc/hosts /etc/hosts
 <br>
 EXPOSE 456
 SMTP:
+<br>
 EXPOSE 25
 SMTP (STARTTLS for encryption):
+<br>
 EXPOSE 587
 POP3:
+<br>
 EXPOSE 110
 SSL-POP (encrypted):
+<br>
 EXPOSE 995
 MAP:
+<br>
 IMAP (encrypted):
+<br>
 EXPOSE 993
 
 # Etat d'avancement et de fonctionnement du prototype
 
 * 22/08/2022
+<br>
 Service configuré 
 
 # Organisation du travail
