@@ -1,38 +1,53 @@
-# Conventions et bonnes pratiques pour le repository
-
-Présentation et explication de vos conventions.  
 
 # Workflow de développement
 
-Explication + schéma de toutes les étapes depuis l'édition d'un fichier de configuration en local jusqu'au déploiement dans un container sur un VPS.  
+Création du Dockerfile 
+* Mise à jour et installation des services
+RUN apt-get update && apt-get -y upgrade
+RUN apt-get install -y rsyslog
+RUN apt-get install -y postfix
+RUN apt-get install -y dovecot-imapd dovecot-pop3d
+
+* On copie les fichiers contenant les configuration pour Postfix vers le dossier correspondant
+COPY etc/postfix/main.cf /etc/postfix/main.cf
+COPY etc/postfix/master.cf /etc/postfix/master.cf
+
+
+* On copie les fichiers contenant les configuration pour dovecot vers le dossier correspondant
+COPY etc/dovecot/conf.d/* /etc/dovecot/conf.d/
+COPY etc/dovecot/dovecot.conf /etc/dovecot/dovecot.conf
+
+* On copie dans le dossier de configuration la liste des utilisateurs et on exécute celui ci
+COPY users /users
+RUN newusers /users
+RUN rm /users
+
+* On copie dans le dossier de configuration le fichier host contenant les informations nécessaire au fonctionnement du serveur mail
+COPY etc/hosts /etc/hosts
+
+* ouverture des ports d'écoute nécessaire au serveur mail
+EXPOSE 456
+# SMTP
+EXPOSE 25
+# SMTP (STARTTLS for encryption)
+EXPOSE 587
+# POP3
+EXPOSE 110
+# SSL-POP (encrypted)
+EXPOSE 995
+# IMAP
+EXPOSE 143
+# IMAP (encrypted)
+EXPOSE 993
 
 # Etat d'avancement et de fonctionnement du prototype
 
-## Service 1 : 
-
-Configuré et testé, documentation encore à faire
-
-## Service 2 : 
-
-Configuré, mais bug en cours de résolution : Les utilisateurs internes ne peuvent pas utiliser le service.  
-
-## Service 3 : 
-
-En cours de configuration
-
-Etc. 
+22/08/2022
+Service configuré 
 
 # Organisation du travail
 
-Description du mode de fonctionnement 
+François s'est occupé de la mise en place du service et de la configuration, ainsi qu'a la redaction de cette page.
 
-## Bilan 1 au XX/XX 
 
-Qu'est ce qui fonctionne dans notre méthode de travail?  Qu'est ce qui ne fonctionne pas?  Que modifie-t'on pour la suite
-
-## Bilan 2 au XX/XX 
-
-Qu'est ce qui fonctionne?  Qu'est ce qui ne fonctionne pas?  Les mesures prises la dernière fois sont-elles efficaces?  Que modifie-t'on pour la suite
-
-Etc.  
 
