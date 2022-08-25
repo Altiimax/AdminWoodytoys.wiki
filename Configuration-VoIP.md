@@ -1,5 +1,11 @@
 
 # Workflow de développement
+On crée un dossier etc qui contiendra les fichiers pour paramétriser le serveur Asterisk VoIP
+
+* extensions.conf : Contient la configuration pour les différents départements, les numéros pris en compte pour chacun et la priorité.
+* sip.conf : Contient la configuration générale du serveur, son ip, port d'écoute.
+* users.conf : Pemet de créer des utilisateurs et leurs donner les accès désiré.
+voicemail.conf : Fichier de configuration requis pour l'ajout d'un système de messagerie.
 
 Création du fichier Docker contenant la commandea pour installer Asterisk
 * RUN apt-get install -y asterisk
